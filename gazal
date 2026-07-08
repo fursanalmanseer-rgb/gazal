@@ -1,0 +1,118 @@
+index. html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+content="width=device-width, initial
+scale=1.0">
+    <title>Our Little World </title>
+    <style>
+        body { background: #000; color: #fff; 
+font-family: 'Segoe UI', sans-serif; text-align: 
+center; margin: 0; padding: 20px; }
+        .container { display: flex; flex-direction: 
+column; align-items: center; justify-content: 
+center; min-height: 100vh; }
+        h1 { color: #ff4d4d; }
+        #counter { font-size: 1.8em; margin: 
+20px 0; }
+        #visit-msg { font-size: 1.2em; color: 
+#aaa; margin-bottom: 20px; }
+        .btn { padding: 15px 30px; margin: 10px; 
+border: none; border-radius: 25px; 
+background: #fff; color: #000; font-weight: 
+bold; cursor: pointer; transition: 0.3s; }
+        .btn:hover { background: #ff4d4d; color: 
+#fff; }
+        /* ﺔﻟﺎﺳﺮﻟا ﻢٮﻤﺼٮ */       
+ 
+        .modal { display: none; position: fixed; 
+top: 0; left: 0; width: 100%; height: 100%; 
+background: rgba(0,0,0,0.9); justify-content: 
+center; align-items: center; }
+        .modal-content { background: #1a1a1a; 
+padding: 30px; border-radius: 20px; max
+width: 80%; line-height: 1.8; color: #fff; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1 id="title">To My Ghazal </h1>
+    <div id="visit-msg"></div>
+    <div id="counter"> بﺎﺴﺤﻟا يرﺎﺣ ...</div>
+    
+    <button class="btn" 
+onclick="openMessage()"> ىﺋﺮڡٮﻟ ﺎٮﻫ ىطﻌﺿا >button/< ﱵﻟﺎﺳ
+ر
+    <button class="btn" 
+onclick="vibratePhone()"> نﺎﺳﺮڡ ﻦﻣ ﻦﻀﺣ 
+</button>
+</div>
+<div id="messageModal" class="modal" 
+onclick="closeMessage()">
+    <div class="modal-content">
+        <h2> ﱵٮٮد ﻞكو ىحور …لزﻋ ﻰﻟإ </h2>
+        <p> ﱵيٮوٮٮ ﺲٮ ﻮﻣ ِﺖٮإ ،ﻻ ﻻ ﻻ …ﱵيٮوٮٮ …لزﻋ…  ﻞكو ،ﱯﻠڡو ،ىٮﺎٮﺣو ،يرﻤﻋو ،ىحور ِﺖٮ
+إ>br><br<. ﱵٮٮ
+د ىكٮﻠﻋ فﺎﺤٮو ،ىلﺎﺣ ﻦﻣ ﺮٮﻛأ ﻚٮﺤٮ ىٮإ ىّٮر ﺪﻬﺸٮ       
+  ﻞكو ،ﺔﻤﻌٮ ﻞﻤﺣأ ﻮﻫ ىٮﺎٮﺤٮ كدﻮﺣو .ﺎٮٮﺪﻟﺎٮ ﳾإ يأ ﻦ
+ﻣ< br><br >.ﺎهٮﻠﻋ ﺎٮٮر ﺪﻤﺤٮ ﻚﻌﻣ ﺎٮأو ّﺮﻤٮ مﻮ
+ٮ ﺎﻣو ،ﲏﻀﺤٮو ،ﱯٮﺤٮو ،ىعﻣ ﺎًﻤٮاد ّ ﲇﻀٮ بر ﺎٮ       
+  ﻪٮڡ كزوﺤٮأ ﲇﻟا مﻮٮﻟا ىحٮ بر ﺎيو .فﺮﻃ يأ ﺎٮيٮ قرڡ
+ٮ ﺾﻌٮ ﻊﻣ ﺎﻫﺎٮﻤﺳر ﲇﻟا مﻼﺣﻷا ﻞك ﻖڡﺤٮو ،ﺖڡو بﺮڡﺄ
+ٮ< br><br >.ةﻮﻄﺤٮ ةﻮﻄﺣ ،اوﺳ ﺎﻬﺸٮﻌٮو ،ﻦٮٮﺳ ﻊٮرأ ﻦ
+ﻣ ،كﺪٮﺳ ﺎٮأ .ا ًﺪٮأ ﻚﻟﺎﺤﻟ ﺶﻣ ﻚٮإ ىڡﺮﻌٮ ﻚٮﺪٮ       
+  ﻦﻜﻤﻣ ﺺﺤﺷ ﻞكو ،ىكﻮﺣأو ،ﻚٮﺣﺎﺻو ،ﻚٮٮٮﺣو ،كﺮﻬﻃ
+و ،ﻚٮﻜﺤﺿ فﻮﺷأ ﻮﻫ هﺎٮﻤٮٮ ﲇﻟا ﻞك .ﺎٮٮﺪﻟﺎﻬٮ ﻪٮﺣﺎٮﺤ
+ٮ يأ ﻚﻠﻋﺰٮ ﺎﻣو ،ﺔﻃﻮﺴٮﻣو ﺔﺣﺎٮﺮﻣ ﻚڡﻮﺷأ
+و< br><br >.ﳾ
+إ ﺐٮﺴٮ ﻦٮٮﻌﺻ يوﺷ اوٮﰷ ﻦٮﻣﻮٮ ﺮﺣآ نإ فرﺎﻋو       
+  ،ﱯﻠڡٮ ﻚٮٮﲀﻣ ﺮّٮﻌيٮ ﺎٮٮﺪﻟﺎٮ ﳾإ ﻻو ﺲٮ …ﺔﻬڡﺎٮ تﻼﻌ
+ﺷ< br><br >.ﻚﻟإ ﱯﺣ ﻦﻣ ةرذ ﻒڡﺤيٮ ﻻ
+و نﺎﺸﻋ ﺎﻬﻠﻤﻋأ ﺖٮٮﺣ ﺲٮ ،ا ًﺪﺣ ﺔﻄٮﺴٮ ﺔٮﺪﻬﻟا يﺎﻫ       
+  ﻞكٮ ﻚﻌﻣ ﻪٮﻠڡ ﺺﺤﺷ ىڡ نإ يرﻛﺬتٮ ﺎهٮﺤٮڡٮ ةﺮﻣ ﻞ
+ك< br><br >.ﻚٮٮﺣ نﰷ ﺎﻣ ﻮﻟ ﱴﺣ ،ﺔﻄﺤ
+ﻟ .ﻪﻠٮڡ ﲇﻟا ﻦﻣ ﺮٮﻛأ مﻮٮ ﻞكو …ةﺮﻜٮو …مﻮٮﻟا ﻚٮﺣأ       
+ 
+>b<ىحور ﺎٮ ﻚٮﺣأ>/ b></p <
+    </div>
+</div>
+<script>
+    function updateCounter() {
+        const start = new Date("2023-09-13");
+        const now = new Date();
+        const diff = Math.floor((now - start) / 
+(1000 * 60 * 60 * 24));
+        
+document.getElementById('counter').inner
+Text = `${diff} اﻌﻣ مﻮٮ ً `;
+    }
+    function checkVisitCount() {
+        let count = 
+localStorage.getItem('visitCount') || 0;
+        count = parseInt(count) + 1;
+        localStorage.setItem('visitCount', 
+count);
+        let msg = (count == 1) ? " ﺎٮ ةرﺎيز لوﺄٮ ًﻼﻫأ ;" . لازﻋ ﺎٮ ﻚٮﲀﻣ ىٮروٮ ...ﱵﻌﺣر" : " .ﻮي
+ٮ
+        document.getElementById('visit
+msg').innerText = msg;
+    }
+    function openMessage() 
+{ document.getElementById('messageModal'
+).style.display = 'flex'; }
+    function closeMessage() 
+{ document.getElementById('messageModal'
+).style.display = 'none'; }
+    function vibratePhone() {
+        if (navigator.vibrate) 
+navigator.vibrate(500);
+        alert(" ﻚٮﻮٮﻋ ﴤﻤﻋو ...ﲏﻀﺣ دﺎﻫ يرٮٮﻋا ;)" . يو
+ﺷ
+    }
+    window.onload = () => { updateCounter(); 
+checkVisitCount(); };
+</script>
+</body>
+</html>
